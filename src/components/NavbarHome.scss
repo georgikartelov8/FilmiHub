@@ -1,0 +1,27 @@
+.navBarHome {
+  background-color: rgba(255, 0, 0, 0.142);
+  display: flex;
+  justify-content: space-between;
+
+  h1 {
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+    color: white;
+    margin-left: 50px;
+  }
+  button {
+    position: relative;
+    height: 40px;
+    width: 150px;
+    margin-right: 50px;
+    margin-top: 22px;
+    background-color: rgb(255, 0, 0);
+    color: white;
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+    border-radius: 5px;
+  }
+
+  button:hover {
+    cursor: pointer;
+    background-color: rgb(107, 0, 0);
+  }
+}

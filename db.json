@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "email": "kartelovgeorgi@gmail.com",
+      "username": "GeorgiUser1",
+      "password": "123456",
+      "id": 1
+    },
+    {
+      "email": "sfss@abv.bg",
+      "username": "MarkoDonchevski",
+      "password": "147",
+      "id": 2
+    }
+  ]
+}

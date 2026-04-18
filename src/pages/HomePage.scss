@@ -1,0 +1,25 @@
+.homePage {
+  height: 100vh;
+  width: 100%;
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.8) 0%,
+      rgba(0, 0, 0, 0) 40%,
+      rgba(0, 0, 0, 0) 60%,
+      rgba(0, 0, 0, 0.8) 100%
+    ),
+    url("./US-en-20260323-TRIFECTA-perspective_c0c45de7-747f-477d-98fe-b00abc5ec4fd_large.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  .title {
+    position: absolute;
+    bottom: 0;
+    margin-bottom: 60px;
+    color: white;
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+    margin-left: 50px;
+    text-decoration: underline;
+  }
+}

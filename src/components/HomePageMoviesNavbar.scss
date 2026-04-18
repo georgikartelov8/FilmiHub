@@ -1,0 +1,51 @@
+.navbarContainer {
+  border-bottom: 2px solid red;
+  background-color: rgb(0, 0, 0);
+  display: flex;
+  justify-content: space-between;
+  .searchContainer {
+    display: flex;
+
+    form {
+      margin-left: 50px;
+      margin-top: 25px;
+      input {
+        height: 30px;
+        width: 400px;
+        font-size: larger;
+      }
+      button {
+        height: 35px;
+        width: 100px;
+        margin-left: 10px;
+        background-color: rgb(255, 0, 0);
+        color: white;
+        font-family:
+          "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+        border-radius: 5px;
+      }
+      button:hover {
+        cursor: pointer;
+        background-color: rgb(107, 0, 0);
+      }
+    }
+    h1 {
+      font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+      color: white;
+      margin-left: 50px;
+    }
+  }
+  .userContainer {
+    display: flex;
+    margin-right: 50px;
+    margin-top: 10px;
+    h3 {
+      color: white;
+      margin-right: 30px;
+    }
+    img {
+      height: 50px;
+      width: 50px;
+    }
+  }
+}
